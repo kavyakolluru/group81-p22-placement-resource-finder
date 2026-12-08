@@ -4,7 +4,7 @@
 
 A Python conversational AI that searches a local placement-preparation catalogue and remembers a student's goals within a session. The catalogue contains 11 synthetic aptitude and interview entries. Responses show the matching titles and catalogue excerpts.
 
-**Streamlit:** [Open the live app](https://group-81-p22-placement-resource-finder-nvydxsagnectxqwqdt9fgb.streamlit.app/)
+**Streamlit:** [Open the live app](https://group81-p22-placement-resource-finder-ndbcwckvarttozwfvc3fam.streamlit.app/)
 
 ## Run on Windows with Python 3.14.5
 
