@@ -1,0 +1,20 @@
+UC4 — Find behavioral interview preparation
+Expected: Behavioral Interview Tips ranks first and shows the STAR method.
+
+Conversation 1 (new session)
+Welcome to Placement Preparation Resource Finder, Student!
+State a career goal or search for aptitude and interview resources. Type 'help' for examples or 'quit' to end the session.
+User: 'I need help preparing for behavioral interviews. How do I answer questions about handling disagreements at work?'
+Assistant: Found 5 matching resource(s).
+1. Behavioral Interview Tips (similarity 0.582)
+   Use STAR method (Situation, Task, Action, Result) to structure your answers. Practice common questions like conflict resolution.
+2. Technical Interview Preparation Guide (similarity 0.374)
+   Learn essential data structures like arrays, linked lists, trees, and graphs. Practice coding problems from online judges.
+3. Data Analysis Interview Questions (similarity 0.343)
+   Practice data manipulation, statistical analysis, and business problem solving with datasets.
+4. System Design Interview Guide (similarity 0.314)
+   Practice designing systems like Twitter, YouTube, and ride-sharing apps. Focus on scalability and reliability.
+5. SQL and Database Interview Questions (similarity 0.307)
+   Master JOIN operations, subqueries, indexing, and optimization. Practice on actual databases.
+
+Result: PASS

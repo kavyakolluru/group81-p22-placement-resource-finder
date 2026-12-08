@@ -1,0 +1,14 @@
+UC2 — Find coding resources by meaning
+Expected: The technical interview guide appears among the first three results.
+
+Conversation 1 (new session)
+Welcome to Placement Preparation Resource Finder, Student!
+State a career goal or search for aptitude and interview resources. Type 'help' for examples or 'quit' to end the session.
+User: 'Show me coding questions about trees and graphs.'
+Assistant: Found 2 matching resource(s).
+1. Technical Interview Preparation Guide (similarity 0.404)
+   Learn essential data structures like arrays, linked lists, trees, and graphs. Practice coding problems from online judges.
+2. Python Programming Problems (similarity 0.312)
+   Practice problems covering Python-specific concepts, decorators, generators, and optimization techniques.
+
+Result: PASS

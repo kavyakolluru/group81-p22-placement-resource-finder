@@ -1,0 +1,20 @@
+UC5 — Find resources for a specific role
+Expected: The Product Management Interview Guide ranks first.
+
+Conversation 1 (new session)
+Welcome to Placement Preparation Resource Finder, Student!
+State a career goal or search for aptitude and interview resources. Type 'help' for examples or 'quit' to end the session.
+User: 'Show me resources for product management interviews.'
+Assistant: Found 5 matching resource(s).
+1. Product Management Interview Guide (similarity 0.735)
+   Understand market sizing, feature prioritization, and user-centric design. Practice product case interviews.
+2. System Design Interview Guide (similarity 0.411)
+   Practice designing systems like Twitter, YouTube, and ride-sharing apps. Focus on scalability and reliability.
+3. Technical Interview Preparation Guide (similarity 0.396)
+   Learn essential data structures like arrays, linked lists, trees, and graphs. Practice coding problems from online judges.
+4. Behavioral Interview Tips (similarity 0.383)
+   Use STAR method (Situation, Task, Action, Result) to structure your answers. Practice common questions like conflict resolution.
+5. SQL and Database Interview Questions (similarity 0.370)
+   Master JOIN operations, subqueries, indexing, and optimization. Practice on actual databases.
+
+Result: PASS

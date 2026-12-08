@@ -1,0 +1,19 @@
+UC1 — Store and recall a career goal
+Expected: Recall returns exactly the original goal and keeps the extracted role and skill.
+
+Conversation 1 (new session)
+Welcome to Placement Preparation Resource Finder, Student!
+State a career goal or search for aptitude and interview resources. Type 'help' for examples or 'quit' to end the session.
+User: 'I want to become a software engineer and practice algorithms.'
+Assistant: Goal saved: I want to become a software engineer and practice algorithms.
+Role: Software Engineer
+Skill: Data Structures and Algorithms
+Ask what resources I recommend to use this goal.
+User: 'Do you remember what I said about my goals?'
+Assistant: Goals saved in this session:
+- I want to become a software engineer and practice algorithms.
+User: 'What was my earlier goal?'
+Assistant: Goals saved in this session:
+- I want to become a software engineer and practice algorithms.
+
+Result: PASS

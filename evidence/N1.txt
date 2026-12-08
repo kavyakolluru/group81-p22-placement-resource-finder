@@ -1,0 +1,10 @@
+N1 — Reject whitespace-only input
+Expected: The bot asks for a question or goal and does not add conversation history.
+
+Conversation 1 (new session)
+Welcome to Placement Preparation Resource Finder, Student!
+State a career goal or search for aptitude and interview resources. Type 'help' for examples or 'quit' to end the session.
+User: '   '
+Assistant: Please enter a placement goal or a resource question.
+
+Result: PASS

@@ -1,0 +1,32 @@
+UC3 — Recommend resources using prior context
+Expected: The identical follow-up ranks the database guide first for SQL and the ML guide first for ML.
+
+Conversation 1 (new session)
+Welcome to Placement Preparation Resource Finder, Student!
+State a career goal or search for aptitude and interview resources. Type 'help' for examples or 'quit' to end the session.
+User: 'I am preparing for backend developer interviews and want to improve SQL.'
+Assistant: Goal saved: I am preparing for backend developer interviews and want to improve SQL.
+Role: Backend Developer
+Skill: SQL
+Ask what resources I recommend to use this goal.
+User: 'What resources do you recommend for me?'
+Assistant: Found 2 matching resource(s). Using saved goal: I am preparing for backend developer interviews and want to improve SQL.
+1. SQL and Database Interview Questions (similarity 0.510)
+   Master JOIN operations, subqueries, indexing, and optimization. Practice on actual databases.
+2. Frontend Development Interview Topics (similarity 0.351)
+   Master DOM manipulation, async JavaScript, React hooks, and CSS layouts. Build projects to showcase.
+
+Conversation 2 (new session)
+Welcome to Placement Preparation Resource Finder, Student!
+State a career goal or search for aptitude and interview resources. Type 'help' for examples or 'quit' to end the session.
+User: 'My goal is to become a machine learning engineer.'
+Assistant: Goal saved: My goal is to become a machine learning engineer.
+Role: Machine Learning Engineer
+Skill: Machine Learning
+Ask what resources I recommend to use this goal.
+User: 'What resources do you recommend for me?'
+Assistant: Found 1 matching resource(s). Using saved goal: My goal is to become a machine learning engineer.
+1. Machine Learning Interview Preparation (similarity 0.534)
+   Study supervised and unsupervised learning, neural networks, feature engineering, and model evaluation.
+
+Result: PASS

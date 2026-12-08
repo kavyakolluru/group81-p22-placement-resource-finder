@@ -1,0 +1,14 @@
+N2 — Decline an unrelated query
+Expected: The weather query returns no resources, 'equity' does not quit, and the exact quit command ends the session.
+
+Conversation 1 (new session)
+Welcome to Placement Preparation Resource Finder, Student!
+State a career goal or search for aptitude and interview resources. Type 'help' for examples or 'quit' to end the session.
+User: "What is tomorrow's weather?"
+Assistant: No relevant placement resources were found. Try a specific role or skill.
+User: 'Find resources for workplace equity'
+Assistant: No relevant placement resources were found. Try a specific role or skill.
+User: 'quit'
+Assistant: Session ended. Data saved.
+
+Result: PASS
