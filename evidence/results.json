@@ -1,0 +1,143 @@
+{
+  "python": "3.14.5",
+  "platform": "Windows",
+  "scenarios": [
+    {
+      "id": "UC1",
+      "title": "Store and recall a career goal",
+      "inputs": [
+        [
+          "I want to become a software engineer and practice algorithms.",
+          "Do you remember what I said about my goals?",
+          "What was my earlier goal?"
+        ]
+      ],
+      "expected": "Recall returns exactly the original goal and keeps the extracted role and skill.",
+      "actual": [
+        [
+          "Goal saved: I want to become a software engineer and practice algorithms.\nRole: Software Engineer\nSkill: Data Structures and Algorithms\nAsk what resources I recommend to use this goal.",
+          "Goals saved in this session:\n- I want to become a software engineer and practice algorithms.",
+          "Goals saved in this session:\n- I want to become a software engineer and practice algorithms."
+        ]
+      ],
+      "result": "PASS",
+      "evidence": "UC1.txt"
+    },
+    {
+      "id": "UC2",
+      "title": "Find coding resources by meaning",
+      "inputs": [
+        [
+          "Show me coding questions about trees and graphs."
+        ]
+      ],
+      "expected": "The technical interview guide appears among the first three results.",
+      "actual": [
+        [
+          "Found 2 matching resource(s).\n1. Technical Interview Preparation Guide (similarity 0.404)\n   Learn essential data structures like arrays, linked lists, trees, and graphs. Practice coding problems from online judges.\n2. Python Programming Problems (similarity 0.312)\n   Practice problems covering Python-specific concepts, decorators, generators, and optimization techniques."
+        ]
+      ],
+      "result": "PASS",
+      "evidence": "UC2.txt"
+    },
+    {
+      "id": "UC3",
+      "title": "Recommend resources using prior context",
+      "inputs": [
+        [
+          "I am preparing for backend developer interviews and want to improve SQL.",
+          "What resources do you recommend for me?"
+        ],
+        [
+          "My goal is to become a machine learning engineer.",
+          "What resources do you recommend for me?"
+        ]
+      ],
+      "expected": "The identical follow-up ranks the database guide first for SQL and the ML guide first for ML.",
+      "actual": [
+        [
+          "Goal saved: I am preparing for backend developer interviews and want to improve SQL.\nRole: Backend Developer\nSkill: SQL\nAsk what resources I recommend to use this goal.",
+          "Found 2 matching resource(s). Using saved goal: I am preparing for backend developer interviews and want to improve SQL.\n1. SQL and Database Interview Questions (similarity 0.510)\n   Master JOIN operations, subqueries, indexing, and optimization. Practice on actual databases.\n2. Frontend Development Interview Topics (similarity 0.351)\n   Master DOM manipulation, async JavaScript, React hooks, and CSS layouts. Build projects to showcase."
+        ],
+        [
+          "Goal saved: My goal is to become a machine learning engineer.\nRole: Machine Learning Engineer\nSkill: Machine Learning\nAsk what resources I recommend to use this goal.",
+          "Found 1 matching resource(s). Using saved goal: My goal is to become a machine learning engineer.\n1. Machine Learning Interview Preparation (similarity 0.534)\n   Study supervised and unsupervised learning, neural networks, feature engineering, and model evaluation."
+        ]
+      ],
+      "result": "PASS",
+      "evidence": "UC3.txt"
+    },
+    {
+      "id": "UC4",
+      "title": "Find behavioral interview preparation",
+      "inputs": [
+        [
+          "I need help preparing for behavioral interviews. How do I answer questions about handling disagreements at work?"
+        ]
+      ],
+      "expected": "Behavioral Interview Tips ranks first and shows the STAR method.",
+      "actual": [
+        [
+          "Found 5 matching resource(s).\n1. Behavioral Interview Tips (similarity 0.582)\n   Use STAR method (Situation, Task, Action, Result) to structure your answers. Practice common questions like conflict resolution.\n2. Technical Interview Preparation Guide (similarity 0.374)\n   Learn essential data structures like arrays, linked lists, trees, and graphs. Practice coding problems from online judges.\n3. Data Analysis Interview Questions (similarity 0.343)\n   Practice data manipulation, statistical analysis, and business problem solving with datasets.\n4. System Design Interview Guide (similarity 0.314)\n   Practice designing systems like Twitter, YouTube, and ride-sharing apps. Focus on scalability and reliability.\n5. SQL and Database Interview Questions (similarity 0.307)\n   Master JOIN operations, subqueries, indexing, and optimization. Practice on actual databases."
+        ]
+      ],
+      "result": "PASS",
+      "evidence": "UC4.txt"
+    },
+    {
+      "id": "UC5",
+      "title": "Find resources for a specific role",
+      "inputs": [
+        [
+          "Show me resources for product management interviews."
+        ]
+      ],
+      "expected": "The Product Management Interview Guide ranks first.",
+      "actual": [
+        [
+          "Found 5 matching resource(s).\n1. Product Management Interview Guide (similarity 0.735)\n   Understand market sizing, feature prioritization, and user-centric design. Practice product case interviews.\n2. System Design Interview Guide (similarity 0.411)\n   Practice designing systems like Twitter, YouTube, and ride-sharing apps. Focus on scalability and reliability.\n3. Technical Interview Preparation Guide (similarity 0.396)\n   Learn essential data structures like arrays, linked lists, trees, and graphs. Practice coding problems from online judges.\n4. Behavioral Interview Tips (similarity 0.383)\n   Use STAR method (Situation, Task, Action, Result) to structure your answers. Practice common questions like conflict resolution.\n5. SQL and Database Interview Questions (similarity 0.370)\n   Master JOIN operations, subqueries, indexing, and optimization. Practice on actual databases."
+        ]
+      ],
+      "result": "PASS",
+      "evidence": "UC5.txt"
+    },
+    {
+      "id": "N1",
+      "title": "Reject whitespace-only input",
+      "inputs": [
+        [
+          "   "
+        ]
+      ],
+      "expected": "The bot asks for a question or goal and does not add conversation history.",
+      "actual": [
+        [
+          "Please enter a placement goal or a resource question."
+        ]
+      ],
+      "result": "PASS",
+      "evidence": "N1.txt"
+    },
+    {
+      "id": "N2",
+      "title": "Decline an unrelated query",
+      "inputs": [
+        [
+          "What is tomorrow's weather?",
+          "Find resources for workplace equity",
+          "quit"
+        ]
+      ],
+      "expected": "The weather query returns no resources, 'equity' does not quit, and the exact quit command ends the session.",
+      "actual": [
+        [
+          "No relevant placement resources were found. Try a specific role or skill.",
+          "No relevant placement resources were found. Try a specific role or skill.",
+          "Session ended. Data saved."
+        ]
+      ],
+      "result": "PASS",
+      "evidence": "N2.txt"
+    }
+  ]
+}
